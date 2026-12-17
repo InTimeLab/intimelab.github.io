@@ -33,7 +33,7 @@ author_profile: true
 				<span style="background-color: rgb(204, 224, 245);font-size:15px"><span style="font-family: arial, helvetica, sans-serif;">G Li, S Peng, X Wan, C Zhang, ..., C Ma, W Wang, H Hu, <strong>Y Zhou*</strong>. "Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters."&nbsp;</span><strong style="font-family: arial, helvetica, sans-serif;">ICLR</strong><span style="font-family: arial, helvetica, sans-serif;">, 2027. (<strong>CCF-A</strong>, <a href="https://" target="_blank" _href="https://">PDF</a>)</span></span> 				
 			</li>
 			<li>
-				<span style="background-color: rgb(204, 224, 245);font-size:15px"><span style="font-family: arial, helvetica, sans-serif;">J Lyu, D Wu, L Li, C Ma, <strong>Y Zhou*</strong>. "Layout-Aware Latent Evidence Reasoning for OCR-Free Key Information Extraction."&nbsp;</span><strong style="font-family: arial, helvetica, sans-serif;">ICLR</strong><span style="font-family: arial, helvetica, sans-serif;">, 2027. (<strong>CCF-A</strong>, <a href="https://" target="_blank" _href="https://">PDF</a>)</span></span> 				
+				<span style="background-color: rgb(204, 224, 245);font-size:15px"><span style="font-family: arial, helvetica, sans-serif;">Y Zhang, D Wu, H Shen, L Li, G Cao, Z Gong, W Dai, X Zhang, C Ma, <strong>Y Zhou*</strong>. "Learn How to Act from Your Own Interactions: On-Policy Self-Distillation for GUI Agents."&nbsp;</span><strong style="font-family: arial, helvetica, sans-serif;">ICLR</strong><span style="font-family: arial, helvetica, sans-serif;">, 2027. (<strong>CCF-A</strong>, <a href="https://" target="_blank" _href="https://">PDF</a>)</span></span> 				
 			</li>
 
 		</ol>
@@ -187,10 +187,6 @@ D Wu, D Yang, J Yao, H Zhang, C Ma, <strong>Y Zhou*</strong>, S Zhao. "MVEI & Em
 			<li>
 				<span style="font-family: arial, helvetica, sans-serif;"><span style="background-color: rgb(242, 242, 245);font-size:15px">
 A Zhang, M Gao, D Yang, L Chen, D Zhang, Y Wu, Y Hu, <strong>Y Zhou*</strong>. "From Glance to Scrutiny: Progressive Distortion Reasoning for Fine-Grained Image Quality Assessment." arXiv, 2026. (<a href="https://arxiv.org/abs/2609.08316" target="_blank" _href="https://arxiv.org/abs/2609.08316">PDF</a>)</span></span>  
-			</li>
-			<li>
-				<span style="font-family: arial, helvetica, sans-serif;"><span style="background-color: rgb(204, 224, 245);font-size:15px">
-Y Zhang, D Wu, H Shen, L Li, G Cao, Z Gong, W Dai, X Zhang, C Ma, <strong>Y Zhou*</strong>. "Learn How to Act from Your Own Interactions: On-Policy Self-Distillation for GUI Agents." arXiv, 2026. (<a href="https://arxiv.org/abs/2609.27307" target="_blank" _href="https://arxiv.org/abs/2609.27307">PDF</a>)</span></span>  
 			</li>
 
 		</ol>
