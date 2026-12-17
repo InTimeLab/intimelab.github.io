@@ -38,6 +38,9 @@ author_profile: true
 			<li>
 				<span style="background-color: rgb(232, 204, 242);font-size:15px"><span style="font-family: arial, helvetica, sans-serif;">S Peng, W Wang, F Lu, G Li, X Wan, Z Ruan, N Qiao, P Lyu, S Zhang, Z Cai, <strong>Y Zhou*</strong>, Q Fan, Z Tian, Y Tian. "SIGHT: Compositional Skill Routing for Instance-Specific Rubric Generation across Heterogeneous Multimodal Tasks." </span><strong>ICLR</strong>, 2027. (<strong>CCF-A</strong>, <a href="https://" target="_blank" _href="https://">PDF</a>)</span></span>  
 			</li>
+			<li>
+				<span style="font-family: arial, helvetica, sans-serif;"><span style="background-color: rgb(250, 235, 200);font-size:15px">A Zhang, M Gao, D Yang, I Huang, L Chen, D Zhang, Z Xu, C Ma, <strong>Y Zhou*</strong>. "Teaching with Hindsight: Reflection-Induced Correction for On-Policy Distillation." <strong>ICLR</strong>, 2027. (<strong>CCF-A</strong>, <a href="https://" target="_blank" _href="https://">PDF</a>)</span></span>  			
+			</li>
 
 		</ol>
 		<p style="text-wrap: wrap;">
