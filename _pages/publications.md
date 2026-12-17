@@ -28,8 +28,15 @@ author_profile: true
 		<ol style="text-wrap: wrap;">			
 			<li>
 				<span style="background-color: rgb(204, 224, 245);font-size:15px"><span style="font-family: arial, helvetica, sans-serif;">J Lyu, D Wu, L Li, C Ma, <strong>Y Zhou*</strong>. "Layout-Aware Latent Evidence Reasoning for OCR-Free Key Information Extraction."&nbsp;</span><strong style="font-family: arial, helvetica, sans-serif;">ICLR</strong><span style="font-family: arial, helvetica, sans-serif;">, 2027. (<strong>CCF-A</strong>, <a href="https://" target="_blank" _href="https://">PDF</a>)</span></span> 				
-			</li>	
+			</li>
+			<li>
+				<span style="background-color: rgb(204, 224, 245);font-size:15px"><span style="font-family: arial, helvetica, sans-serif;">G Li, S Peng, X Wan, C Zhang, ..., C Ma, W Wang, H Hu, <strong>Y Zhou*</strong>. "Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters."&nbsp;</span><strong style="font-family: arial, helvetica, sans-serif;">ICLR</strong><span style="font-family: arial, helvetica, sans-serif;">, 2027. (<strong>CCF-A</strong>, <a href="https://" target="_blank" _href="https://">PDF</a>)</span></span> 				
+			</li>
+			<li>
+				<span style="background-color: rgb(204, 224, 245);font-size:15px"><span style="font-family: arial, helvetica, sans-serif;">J Lyu, D Wu, L Li, C Ma, <strong>Y Zhou*</strong>. "Layout-Aware Latent Evidence Reasoning for OCR-Free Key Information Extraction."&nbsp;</span><strong style="font-family: arial, helvetica, sans-serif;">ICLR</strong><span style="font-family: arial, helvetica, sans-serif;">, 2027. (<strong>CCF-A</strong>, <a href="https://" target="_blank" _href="https://">PDF</a>)</span></span> 				
+			</li>
 
+		</ol>
 		<p style="text-wrap: wrap;">
 			<span style="font-family: arial, helvetica, sans-serif;">
 				<strong><span style="font-size:15px">2026</span></strong>
@@ -169,10 +176,6 @@ T Cao, J Lyu, D Yang, W Mu, <strong>Y Zhou*</strong>. "Towards Breaking the Visu
    			<li>
 				<span style="font-family: arial, helvetica, sans-serif;"><span style="background-color: rgb(204, 224, 245);font-size:15px">
 J Lyu, P Fu, Z Li, W Zeng, S Zhan, J Yang, C Ma, <strong>Y Zhou*</strong>, Z Luo, J Luan. "IMTBench: A Multi-Scenario Cross-Modal Collaborative Evaluation Benchmark for In-Image Machine Translation." arXiv, 2026. (<a href="https://arxiv.org/abs/2603.10495" target="_blank" _href="https://arxiv.org/abs/2603.10495">PDF</a>)</span></span>  
-			</li>
-			<li>
-				<span style="font-family: arial, helvetica, sans-serif;"><span style="background-color: rgb(204, 224, 245);font-size:15px">
-G Li, S Peng, X Wan, C Zhang, ..., C Ma, W Wang, <strong>Y Zhou*</strong>, H Hu. "Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters." arXiv, 2026. (<a href="https://arxiv.org/abs/2605.11960" target="_blank" _href="https://arxiv.org/abs/2605.11960">PDF</a>)</span></span>  
 			</li>	
 			<li>
 				<span style="font-family: arial, helvetica, sans-serif;"><span style="background-color: rgb(232, 204, 242);font-size:15px">
