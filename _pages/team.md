@@ -60,7 +60,7 @@ author_profile: true
      <strong style="">申同学</strong>，2021级硕转博，一作<span style="background-color: rgb(198, 217, 240);">AAAI *1、IJCAI *1</span>，CSIG 2022票据识别与分析挑战赛冠军、ICDAR 2025复杂版面文本图像端到端机器翻译竞赛冠军，入职腾讯混元大模型团队（青云计划）。（HW@IIE）
     </li>    
     <li>
-     <strong style="">张同学</strong>，2021级直博生，一作<span style="background-color: rgb(198, 217, 240);">ECCV *1、ICML *1、AAAI *2</span>，所长优秀奖。（AT@IIE）
+     <strong style="">张同学</strong>，2021级直博生，一作<span style="background-color: rgb(198, 217, 240);">ECCV *1、ICML *1、ICLR *1、AAAI *2</span>，所长优秀奖。（AT@IIE）
     </li>
     <li>
      <strong style="">吴同学</strong>，2021级硕转博，一作<span style="background-color: rgb(198, 217, 240);">ICML *1、ICLR *2、ACM MM *2</span>、<span style="background-color: rgb(235, 241, 221);">PR *2</span>，北京图象图形学学会2026优秀博士学位论文提名、2026年度中国科学院院长奖、国奖、所长特别奖，入职清华大学博士后。（DQ@IIE）
@@ -72,10 +72,10 @@ author_profile: true
      <strong>杨同学</strong>，2021级硕士生，一作<span style="background-color: rgb(198, 217, 240);">IJCV *1</span>、IEEE SPL *1、ICASSP *1，美国东北大学王言治教授博士生。（XM@IIE）
     </li>
     <li>
-     <strong><em>吕同学</em></strong>，2022级直博生，一作<span style="background-color: rgb(198, 217, 240);">ECCV *1、AAAI *1</span>、<span style="background-color: rgb(235, 241, 221);">TOMM *1</span>，所长优秀奖，在读。（JH@IIE）
+     <strong><em>吕同学</em></strong>，2022级直博生，一作<span style="background-color: rgb(198, 217, 240);">ECCV *1、ICLR *1、AAAI *1</span>、<span style="background-color: rgb(235, 241, 221);">TOMM *1</span>，所长优秀奖，在读。（JH@IIE）
     </li>
     <li>
-     <span style="white-space: normal;"><strong><em>张同学</em></strong>，2022级直博生，一作<span style="background-color: rgb(198, 217, 240);">NeurIPS *1、AAAI *1、ACM MM *1</span>、EMNLP Findings *1, PRCV *1、中国图象图形学报 *1，在读。（Y@IIE）</span>
+     <span style="white-space: normal;"><strong><em>张同学</em></strong>，2022级直博生，一作<span style="background-color: rgb(198, 217, 240);">ICLR *1、NeurIPS *1、AAAI *1、ACM MM *1</span>、EMNLP Findings *1, PRCV *1、中国图象图形学报 *1，在读。（Y@IIE）</span>
     </li>
     <li>
      <strong>曾同学</strong>，2022级硕士生，一作<span style="background-color: rgb(198, 217, 240);">NeurIPS Spotlight *1</span>，国奖、优秀毕业生，日本东京大学郑银强教授博士生。（WC@IIE）
@@ -84,7 +84,7 @@ author_profile: true
      <strong>谢同学</strong>，2022级硕士生，一作ICASSP *1，入职快手。（EZ@IIE）
     </li>
     <li>
-     <strong><em>李同学</em></strong>，2023级直博生，一作<span style="background-color: rgb(198, 217, 240);">CVPR *2、ECCV *1、ICML *1</span>，入选2026年中国科协青年科技人才培育工程博士生专项计划，HunyuanOCR核心贡献者之一，ICDAR 2025复杂版面文本图像端到端机器翻译竞赛冠军，2025年度腾讯犀牛鸟精英人才计划，在读。（GL@IIE）
+     <strong><em>李同学</em></strong>，2023级直博生，一作<span style="background-color: rgb(198, 217, 240);">CVPR *2、ECCV *1、ICML *1、ICLR *1</span>，入选2026年中国科协青年科技人才培育工程博士生专项计划，HunyuanOCR核心贡献者之一，ICDAR 2025复杂版面文本图像端到端机器翻译竞赛冠军，2025年度腾讯犀牛鸟精英人才计划，在读。（GL@IIE）
     </li>
     <li>
      <strong>曹同学</strong>，2023级硕士生，一作<span style="background-color: rgb(198, 217, 240);">IJCAI *1</span>、ICDAR *1，入职小红书（SSP Offer）。（TJ@IIE）
