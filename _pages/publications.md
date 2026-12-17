@@ -22,6 +22,16 @@ author_profile: true
 
 		<p style="text-wrap: wrap;">
 			<span style="font-family: arial, helvetica, sans-serif;">
+				<strong><span style="font-size:15px">2027</span></strong>
+			</span>
+		</p>
+		<ol style="text-wrap: wrap;">			
+			<li>
+				<span style="background-color: rgb(204, 224, 245);font-size:15px"><span style="font-family: arial, helvetica, sans-serif;">J Lyu, D Wu, L Li, C Ma, <strong>Y Zhou*</strong>. "Layout-Aware Latent Evidence Reasoning for OCR-Free Key Information Extraction."&nbsp;</span><strong style="font-family: arial, helvetica, sans-serif;">ICLR</strong><span style="font-family: arial, helvetica, sans-serif;">, 2027. (<strong>CCF-A</strong>, <a href="https://" target="_blank" _href="https://">PDF</a>)</span></span> 				
+			</li>	
+
+		<p style="text-wrap: wrap;">
+			<span style="font-family: arial, helvetica, sans-serif;">
 				<strong><span style="font-size:15px">2026</span></strong>
 			</span>
 		</p>
