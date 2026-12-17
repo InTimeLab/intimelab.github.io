@@ -66,6 +66,7 @@ redirect_from:
 
 <div class="news">
     <strong>最新消息：</strong><br>    
+    <em>26年12月17日，祝贺<strong>吕嘉昊</strong>关键信息抽取、<strong>李庚洛</strong>汉字演进评测基准&评分准则生成、<strong>张言</strong>GUI智能体自蒸馏、<strong>张傲婷</strong>自蒸馏反思矫正共5项工作被<strong>ICLR 2027</strong>接收！</em><br>    
     <em>26年11月12日，祝贺<strong>张傲婷</strong>顺利通过博士学位论文答辩！</em><br>
     <em>26年10月21日，祝贺<strong>李庚洛</strong>入选2026年<strong>中国科协青年科技人才培育工程博士生专项计划</strong>！</em><br>
     <em>26年10月21日，周宇老师任ICML 2027 <strong>Area Chair</strong>。</em><br>
