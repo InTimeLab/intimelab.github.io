@@ -39,8 +39,7 @@ author_profile: true
    <li>Area Chair: ICML, NeurIPS, ACM MM, ICDAR, ICME, PRCV</li>
    <li>SPC Member: AAAI, IJCAI, ICDAR</li>      
    <li>论坛主席: 2025年，CSIG文档图像分析与识别专委会，多模态大模型与可视文本智能（OCR）学术论坛，南开大学</li>
-   <li>Workshop Organization: ICDAR 2025 Workshop on Visual Text Generation and Text Image Processing</li>  
-   <li>Publication Chair: ICME 27</li>
+   <li>Workshop Organization: ICDAR 2025 Workshop on Visual Text Generation and Text Image Processing</li>     
    <li>Sponsorship Chair: ICDAR 25</li>
    <li>Webpage Chair: PRCV 25</li>      
    <li>PC Member: CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML, AAAI, IJCAI, ACM MM, ICDAR, ECAI, ICPR, ...</li>
