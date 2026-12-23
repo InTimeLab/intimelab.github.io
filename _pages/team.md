@@ -7,7 +7,7 @@ author_profile: true
 
 <div class="mi-box">
  <div class="mib-c ">
-  <p>* 含<strong>全部毕业生</strong></p>
+  <p>* 含<strong>全部毕业生（含联培学生）</strong></p>
   <p>
    <span style="background-color: rgb(255, 255, 255);">* CCF-A&THU-A&nbsp;</span><span style="background-color: rgb(198, 217, 240);">&nbsp; &nbsp;&nbsp;</span>
    <span style="background-color: rgb(255, 255, 255);"><span style="text-wrap: wrap;">、SCI一区&nbsp;</span><span style="text-wrap: wrap; background-color: rgb(235, 241, 221);">&nbsp; &nbsp;&nbsp;</span><p>        
