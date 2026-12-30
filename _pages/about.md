@@ -17,11 +17,36 @@ redirect_from:
     <li>深度学习与人工智能安全等</li>
   </ul>
 
-  <!-- 访客地图 Widget：位于研究方向正下方，控制宽度 <= 512px 以完整显示全球 -->
+  <!-- 访客地图：使用 iframe srcdoc 隔离 map.js，限制最大宽度 <= 500px 以完整显示全球 -->
   <div class="visitor-map">
-    <script type="text/javascript" id="mapmyvisitors"    
-      src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&cl=ffffff&w=a&t=tt&zoom=1">
-    </script>
+    <iframe
+      srcdoc='
+        <!doctype html>
+        <html>
+        <head>
+          <meta charset="utf-8">
+          <style>
+            html, body {
+              margin: 0;
+              padding: 0;
+              width: 100%;
+              height: 100%;
+              overflow: hidden;
+              background: #fff;
+            }
+          </style>
+        </head>
+        <body>
+          <script type="text/javascript" id="mapmyvisitors"
+            src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;w=a&amp;t=tt">
+          </script>
+        </body>
+        </html>
+      '
+      title="Visitor Map"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
   </div>
 </div>
 
@@ -43,34 +68,22 @@ redirect_from:
     line-height: 1.6;
   }
 
-  /* 关键：max-width: 512px 让 Leaflet 保持 zoom=1，完整显示整个世界地图 */
+  /* 地图外层容器：宽度不超过 500px，迫使内部 Leaflet 保持全球视野 */
   .visitor-map {
     width: 100%;
-    max-width: 512px;
+    max-width: 500px; /* 如需调整地图宽度，改这里 */
     margin-top: 1.2em;
-    overflow: hidden;
     border-radius: 6px;
+    overflow: hidden;
     border: 1px solid #e5e5e5;
     background: #fff;
   }
 
-  /* 关键：按约 750:550 的比例设置高度，避免地图被放大裁切 */
-  .visitor-map > div,
-  .visitor-map > iframe {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: 375px !important; /* 512 / 1.36 ≈ 376，取整 375 */
+  /* 地图 iframe：宽高可自由修改，建议宽高比约 4:3 或 1.36:1 */
+  .visitor-map iframe {
     display: block;
-    border: 0;
-  }
-
-  /* 只控制脚本生成的最外层容器尺寸，不干扰 Leaflet 内部瓦片清晰度 */
-  .visitor-map > div,
-  .visitor-map > iframe {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: 260px !important;
-    display: block;
+    width: 100%;
+    height: 360px; /* 如需调整地图高度，改这里（建议 340px–375px） */
     border: 0;
   }
 
@@ -116,9 +129,8 @@ redirect_from:
       max-width: 100%;
     }
 
-    .visitor-map > div,
-    .visitor-map > iframe {
-      height: 240px !important;
+    .visitor-map iframe {
+      height: 270px; /* 手机端高度，可按需调整 */
     }
   }
 </style>
