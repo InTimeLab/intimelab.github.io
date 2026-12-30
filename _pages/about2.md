@@ -17,17 +17,25 @@ redirect_from:
     <li>深度学习与人工智能安全等</li>
   </ul>
 
-  <!-- 访客地图：方案三，直接嵌入 map.js，并限制容器最大宽度 <= 500px -->
+  <!-- MapMyVisitors 静态地图嵌入：已注释，不再显示
   <div class="visitor-map">
-    <script type="text/javascript" id="mapmyvisitors"
-      src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;w=a&amp;t=tt">
-    </script>
+    <a href="https://mapmyvisitors.com/web/1caaz" title="Visit tracker" target="_blank" rel="noopener">
+      <img
+        src="https://mapmyvisitors.com/map.png?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;t=tt"
+        width="460"
+        height="276"
+        alt="Visit tracker"
+        loading="lazy" />
+    </a>
   </div>
+  -->
 </div>
 
 <style>
   .intro-text {
-    width: 65%; /* 桌面端避开右侧绝对定位的 .news */
+    width: 58%;
+    max-width: 100%;
+    box-sizing: border-box;
     text-wrap: wrap;
     overflow-wrap: break-word;
     word-break: break-word;
@@ -43,33 +51,12 @@ redirect_from:
     line-height: 1.6;
   }
 
-  /* 方案三核心：限制最大宽度 <= 500px，迫使地图保持全球视野，避免左右被裁切 */
-  .visitor-map {
-    width: 100%;
-    max-width: 500px; /* 宽度可调：建议保持在 480px–512px 之间 */
-    margin-top: 1.2em;
-    overflow: hidden;
-    border-radius: 6px;
-    border: 1px solid #e5e5e5;
-    background: #fff;
-  }
-
-  /* 约束脚本生成的最外层地图容器；高度可按需调整 */
-  .visitor-map > div,
-  .visitor-map > iframe {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: 350px !important; /* 高度可调：建议 320px–380px */
-    display: block;
-    border: 0;
-  }
-
   .news {
     position: absolute;
     top: 7%;
-    right: 7%;
+    right: 6%;
     width: 31%;
-    height: 73%;
+    height: 65%;
     overflow-y: auto;
     overflow-x: hidden;
     padding: 10px;
@@ -82,33 +69,16 @@ redirect_from:
     font-size: 14px;
   }
 
-  .map {
-    width: 60%;
-  }
-
   @media screen and (max-width: 800px) {
     .intro-text {
-      width: auto;
+      width: 100%;
     }
 
     .news {
       position: static;
-      width: auto;
+      width: 100%;
       height: auto;
       margin-top: 1em;
-    }
-
-    .map {
-      width: auto;
-    }
-
-    .visitor-map {
-      max-width: 100%; /* 手机端自适应全宽 */
-    }
-
-    .visitor-map > div,
-    .visitor-map > iframe {
-      height: 270px !important; /* 手机端高度可调 */
     }
   }
 </style>
