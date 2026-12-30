@@ -17,8 +17,7 @@ redirect_from:
     <li>深度学习与人工智能安全等</li>
   </ul>
 
-  <!-- MapMyVisitors 静态地图嵌入：已注释，不显示 -->
-  {% comment %}
+  <!-- MapMyVisitors 静态地图嵌入：已注释，不再显示
   <div class="visitor-map">
     <a href="https://mapmyvisitors.com/web/1caaz" title="Visit tracker" target="_blank" rel="noopener">
       <img
@@ -29,7 +28,7 @@ redirect_from:
         loading="lazy" />
     </a>
   </div>
-  {% endcomment %}
+  -->
 </div>
 
 <style>
@@ -51,32 +50,6 @@ redirect_from:
     margin-bottom: 0.3em;
     line-height: 1.6;
   }
-
-  /* 地图容器与图片样式：已注释，不生效 */
-  /*
-  .visitor-map {
-    width: 100%;
-    max-width: 460px;
-    margin-top: 1.2em;
-    aspect-ratio: 460 / 276;
-    overflow: visible;
-  }
-
-  .visitor-map a {
-    display: block;
-    width: 100%;
-    height: 100%;
-  }
-
-  .visitor-map img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border: 0;
-    border-radius: 4px;
-    object-fit: contain;
-  }
-  */
 
   .news {
     position: absolute;
@@ -100,13 +73,6 @@ redirect_from:
     .intro-text {
       width: 100%;
     }
-
-    /* 移动端地图样式：已注释 */
-    /*
-    .visitor-map {
-      max-width: 100%;
-    }
-    */
 
     .news {
       position: static;
