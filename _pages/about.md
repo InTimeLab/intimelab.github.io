@@ -17,11 +17,13 @@ redirect_from:
     <li>深度学习与人工智能安全等</li>
   </ul>
 
-  <!-- 访客地图 Widget：位于研究方向正下方，与 .intro-text 同宽 -->
+  <!-- 访客地图：与研究方向同宽，完整显示 -->
   <div class="visitor-map">
-    <script type="text/javascript" id="mapmyvisitors"
-      src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&cl=ffffff&w=a&t=tt">
-    </script>
+    <a href="https://mapmyvisitors.com/web/1c56d" target="_blank" rel="noopener" title="Visitor Map">
+      <img
+        src="https://mapmyvisitors.com/map.png?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&cl=ffffff&t=tt"
+        alt="Visitor Map">
+    </a>
   </div>
 </div>
 
@@ -43,23 +45,22 @@ redirect_from:
     line-height: 1.6;
   }
 
-  /* 地图容器：继承 .intro-text 宽度，保持横向宽高比 */
+  /* 地图容器：严格继承 .intro-text 的宽度 */
   .visitor-map {
     width: 100%;
     margin-top: 1.2em;
-    aspect-ratio: 16 / 9;
     overflow: hidden;
   }
 
-  /* 只约束地图根节点，不要动内部所有 div */
-  .visitor-map > div,
-  .visitor-map > iframe,
-  .visitor-map > img,
-  .visitor-map > svg {
-    width: 100% !important;
-    height: 100% !important;
-    max-width: 100% !important;
+  .visitor-map a {
     display: block;
+    width: 100%;
+  }
+
+  .visitor-map img {
+    display: block;
+    width: 100%;
+    height: auto;
     border: 0;
   }
 
@@ -99,10 +100,6 @@ redirect_from:
 
     .map {
       width: auto;
-    }
-
-    .visitor-map {
-      aspect-ratio: 16 / 10;
     }
   }
 </style>
