@@ -17,13 +17,11 @@ redirect_from:
     <li>深度学习与人工智能安全等</li>
   </ul>
 
-  <!-- 访客地图：与研究方向同宽，完整显示 -->
+  <!-- 访客地图：使用 map.js 矢量/瓦片渲染，高度控制在 230px 左右以完整显示全球 -->
   <div class="visitor-map">
-    <a href="https://mapmyvisitors.com/web/1c56d" target="_blank" rel="noopener" title="Visitor Map">
-      <img
-        src="https://mapmyvisitors.com/map.png?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&cl=ffffff&t=tt"
-        alt="Visitor Map">
-    </a>
+    <script type="text/javascript" id="mapmyvisitors"
+      src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&cl=ffffff&w=a&t=tt">
+    </script>
   </div>
 </div>
 
@@ -45,22 +43,25 @@ redirect_from:
     line-height: 1.6;
   }
 
-  /* 地图容器：严格继承 .intro-text 的宽度 */
+  /* 关键：控制外层容器高度不超过 240px，让 Leaflet 使用 zoom=1 完整显示世界地图 */
   .visitor-map {
     width: 100%;
+    max-width: 100%;
     margin-top: 1.2em;
+    aspect-ratio: 16 / 9;
+    max-height: 240px;
     overflow: hidden;
+    border-radius: 4px;
   }
 
-  .visitor-map a {
+  /* 只约束脚本生成的最外层包装，绝不要强制内部 canvas/svg/img，避免发虚和裁切 */
+  .visitor-map > div,
+  .visitor-map > iframe {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 230px !important;
+    max-height: 240px !important;
     display: block;
-    width: 100%;
-  }
-
-  .visitor-map img {
-    display: block;
-    width: 100%;
-    height: auto;
     border: 0;
   }
 
@@ -100,6 +101,11 @@ redirect_from:
 
     .map {
       width: auto;
+    }
+
+    .visitor-map > div,
+    .visitor-map > iframe {
+      height: 210px !important;
     }
   }
 </style>
