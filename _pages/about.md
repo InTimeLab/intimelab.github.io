@@ -17,36 +17,11 @@ redirect_from:
     <li>深度学习与人工智能安全等</li>
   </ul>
 
-  <!-- 访客地图：使用 iframe srcdoc 隔离 map.js，限制最大宽度 <= 500px 以完整显示全球 -->
+  <!-- 访客地图：方案三，直接嵌入 map.js，并限制容器最大宽度 <= 500px -->
   <div class="visitor-map">
-    <iframe
-      srcdoc='
-        <!doctype html>
-        <html>
-        <head>
-          <meta charset="utf-8">
-          <style>
-            html, body {
-              margin: 0;
-              padding: 0;
-              width: 100%;
-              height: 100%;
-              overflow: hidden;
-              background: #fff;
-            }
-          </style>
-        </head>
-        <body>
-          <script type="text/javascript" id="mapmyvisitors"
-            src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;w=a&amp;t=tt">
-          </script>
-        </body>
-        </html>
-      '
-      title="Visitor Map"
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade">
-    </iframe>
+    <script type="text/javascript" id="mapmyvisitors"
+      src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;w=a&amp;t=tt">
+    </script>
   </div>
 </div>
 
@@ -68,22 +43,24 @@ redirect_from:
     line-height: 1.6;
   }
 
-  /* 地图外层容器：宽度不超过 500px，迫使内部 Leaflet 保持全球视野 */
+  /* 方案三核心：限制最大宽度 <= 500px，迫使地图保持全球视野，避免左右被裁切 */
   .visitor-map {
     width: 100%;
-    max-width: 500px; /* 如需调整地图宽度，改这里 */
+    max-width: 500px; /* 宽度可调：建议保持在 480px–512px 之间 */
     margin-top: 1.2em;
-    border-radius: 6px;
     overflow: hidden;
+    border-radius: 6px;
     border: 1px solid #e5e5e5;
     background: #fff;
   }
 
-  /* 地图 iframe：宽高可自由修改，建议宽高比约 4:3 或 1.36:1 */
-  .visitor-map iframe {
+  /* 约束脚本生成的最外层地图容器；高度可按需调整 */
+  .visitor-map > div,
+  .visitor-map > iframe {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 350px !important; /* 高度可调：建议 320px–380px */
     display: block;
-    width: 100%;
-    height: 360px; /* 如需调整地图高度，改这里（建议 340px–375px） */
     border: 0;
   }
 
@@ -126,11 +103,12 @@ redirect_from:
     }
 
     .visitor-map {
-      max-width: 100%;
+      max-width: 100%; /* 手机端自适应全宽 */
     }
 
-    .visitor-map iframe {
-      height: 270px; /* 手机端高度，可按需调整 */
+    .visitor-map > div,
+    .visitor-map > iframe {
+      height: 270px !important; /* 手机端高度可调 */
     }
   }
 </style>
