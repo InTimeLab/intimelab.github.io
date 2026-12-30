@@ -20,7 +20,7 @@ redirect_from:
 
 <style>
   .intro-text {
-    width: 58%;
+    width: 65%;
     max-width: 100%;
     box-sizing: border-box;
     text-wrap: wrap;
