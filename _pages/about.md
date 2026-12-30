@@ -19,7 +19,7 @@ redirect_from:
 
   <!-- 访客地图 Widget：位于研究方向正下方，与 .intro-text 同宽 -->
   <div class="visitor-map">
-    <script type="text/javascript" id="mapmyvisitors"      
+    <script type="text/javascript" id="mapmyvisitors"
       src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&cl=ffffff&w=a&t=tt">
     </script>
   </div>
@@ -43,31 +43,24 @@ redirect_from:
     line-height: 1.6;
   }
 
-  /* 地图容器：继承 .intro-text 宽度 */
+  /* 地图容器：继承 .intro-text 宽度，保持横向宽高比 */
   .visitor-map {
     width: 100%;
     margin-top: 1.2em;
+    aspect-ratio: 16 / 9;
     overflow: hidden;
   }
 
-  /* 强制 map.js 生成的内部元素适配容器宽度 */
-  .visitor-map iframe,
-  .visitor-map img,
-  .visitor-map svg,
-  .visitor-map canvas,
-  .visitor-map > div {
+  /* 只约束地图根节点，不要动内部所有 div */
+  .visitor-map > div,
+  .visitor-map > iframe,
+  .visitor-map > img,
+  .visitor-map > svg {
     width: 100% !important;
+    height: 100% !important;
     max-width: 100% !important;
     display: block;
     border: 0;
-  }
-
-  .visitor-map iframe {
-    height: 360px !important;
-  }
-
-  .visitor-map img {
-    height: auto !important;
   }
 
   .news {
@@ -108,8 +101,8 @@ redirect_from:
       width: auto;
     }
 
-    .visitor-map iframe {
-      height: 300px !important;
+    .visitor-map {
+      aspect-ratio: 16 / 10;
     }
   }
 </style>
