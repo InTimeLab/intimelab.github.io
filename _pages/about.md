@@ -16,13 +16,14 @@ redirect_from:
     <li>多模态大模型与内容生成等</li>
     <li>深度学习与人工智能安全等</li>
   </ul>
+</div>
 
-  <!-- 访客地图：方案三，直接嵌入 map.js，并限制容器最大宽度 <= 500px -->
-  <div class="visitor-map">
-    <script type="text/javascript" id="mapmyvisitors"
-      src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;w=a&amp;t=tt">
-    </script>
-  </div>
+
+<!-- 访客地图：方案三，直接嵌入 map.js，并限制容器最大宽度 <= 500px -->
+<div class="visitor-map">
+  <script type="text/javascript" id="mapmyvisitors"
+    src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;w=a&amp;t=tt">
+  </script>
 </div>
 
 <style>
