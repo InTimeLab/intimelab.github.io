@@ -45,19 +45,19 @@ redirect_from:
 
   /* 地图容器：与上方研究方向同宽 */
   .visitor-map {
-    width: 10%;
+    width: 100%;
     margin-top: 1.2em;
     overflow: hidden;
   }
 
   .visitor-map a {
     display: block;
-    width: 10%;
+    width: 100%;
   }
 
   .visitor-map img {
     display: block;
-    width: 10%;
+    width: 100%;
     height: auto;
     border: 0;
   }
