@@ -17,14 +17,11 @@ redirect_from:
     <li>深度学习与人工智能安全等</li>
   </ul>
 
-  <!-- 访客地图：位于研究方向正下方，与 .intro-text 同宽 -->
+  <!-- 访客地图 Widget：位于研究方向正下方，与 .intro-text 同宽 -->
   <div class="visitor-map">
-    <iframe
-      src="https://mapmyvisitors.com/web/1c56d"
-      title="Visitor Map"
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade">
-    </iframe>
+    <script type="text/javascript" id="mapmyvisitors"
+      src="https://mapmyvisitors.com/map.js?d=1c56d&cl=ffffff&w=a">
+    </script>
   </div>
 </div>
 
@@ -50,17 +47,27 @@ redirect_from:
   .visitor-map {
     width: 100%;
     margin-top: 1.2em;
-    border: 1px solid #e5e5e5;
-    border-radius: 4px;
     overflow: hidden;
-    background: #fff;
+  }
+
+  /* 强制 map.js 生成的内部元素适配容器宽度 */
+  .visitor-map iframe,
+  .visitor-map img,
+  .visitor-map svg,
+  .visitor-map canvas,
+  .visitor-map > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    display: block;
+    border: 0;
   }
 
   .visitor-map iframe {
-    width: 100%;
-    height: 360px;
-    display: block;
-    border: 0;
+    height: 360px !important;
+  }
+
+  .visitor-map img {
+    height: auto !important;
   }
 
   .news {
@@ -102,7 +109,7 @@ redirect_from:
     }
 
     .visitor-map iframe {
-      height: 300px;
+      height: 300px !important;
     }
   }
 </style>
