@@ -17,7 +17,7 @@ redirect_from:
     <li>深度学习与人工智能安全等</li>
   </ul>
 
-  <!-- 访客地图：容器按世界地图 2:1 比例自适应，脚本生成的地图铺满容器，避免边缘裁切 -->
+  <!-- 访客地图：方案三，直接嵌入 map.js，并限制容器最大宽度 <= 500px -->
   <div class="visitor-map">
     <script type="text/javascript" id="mapmyvisitors"
       src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;w=a&amp;t=tt">
@@ -43,45 +43,25 @@ redirect_from:
     line-height: 1.6;
   }
 
-  /* 访客地图容器：按世界地图标准横向比例(2:1)保留宽高比，避免地图被纵向/横向裁切 */
+  /* 方案三核心：限制最大宽度 <= 500px，迫使地图保持全球视野，避免左右被裁切 */
   .visitor-map {
     width: 100%;
-    max-width: 560px;
-    aspect-ratio: 2 / 1;            /* 世界地图标准比例，与 Mercator 投影全球视野一致 */
+    max-width: 500px; /* 宽度可调：建议保持在 480px–512px 之间 */
     margin-top: 1.2em;
     overflow: hidden;
     border-radius: 6px;
     border: 1px solid #e5e5e5;
-    background: #2f7fa8;
-    position: relative;
+    background: #fff;
   }
 
-  /* 约束脚本生成的最外层地图容器：铺满容器，禁止脚本自带固定宽高把世界地图挤变形 */
+  /* 约束脚本生成的最外层地图容器；高度可按需调整 */
   .visitor-map > div,
   .visitor-map > iframe {
     width: 100% !important;
     max-width: 100% !important;
-    height: 100% !important;
-    aspect-ratio: 2 / 1;
+    height: 350px !important; /* 高度可调：建议 320px–380px */
     display: block;
     border: 0;
-  }
-
-  /* 兜底：兼容不支持 aspect-ratio 的旧浏览器，按 2:1 比例用 padding 撑起高度 */
-  @supports not (aspect-ratio: 2 / 1) {
-    .visitor-map {
-      height: 0;
-      padding-bottom: 50%;
-    }
-  }
-
-  /* 脚本内部常生成一层内嵌 div / svg，确保其同样铺满、不溢出 */
-  .visitor-map .mapmyvisitors-map,
-  .visitor-map svg,
-  .visitor-map canvas {
-    width: 100% !important;
-    height: 100% !important;
-    display: block;
   }
 
   .news {
@@ -124,13 +104,11 @@ redirect_from:
 
     .visitor-map {
       max-width: 100%; /* 手机端自适应全宽 */
-      aspect-ratio: 2 / 1;
     }
 
     .visitor-map > div,
     .visitor-map > iframe {
-      height: 100% !important;
-      aspect-ratio: 2 / 1;
+      height: 270px !important; /* 手机端高度可调 */
     }
   }
 </style>
@@ -185,5 +163,3 @@ redirect_from:
     <em>24年12月10日，祝贺<strong>申化文/吕嘉昊/张言</strong>的多语言VIE/任意阅读顺序文字Spotting/视频TextVQA、<strong>张傲婷</strong>的增量检测/多标签类增量共5项工作被<strong style="">AAAI 2025</strong>接收！</em><br>
     <em>24年09月26日，祝贺<strong>曾维超</strong>可视文字编辑工作被<strong style="">NeurIPS 2024</strong>接收！Spotlight类型报告。</em><br><br><br>
 </div>
-
-> （注：部分内容由豆包 AI 生成）
