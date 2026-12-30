@@ -54,6 +54,16 @@ redirect_from:
     background: #fff;
   }
 
+  /* 关键：按约 750:550 的比例设置高度，避免地图被放大裁切 */
+  .visitor-map > div,
+  .visitor-map > iframe {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 375px !important; /* 512 / 1.36 ≈ 376，取整 375 */
+    display: block;
+    border: 0;
+  }
+
   /* 只控制脚本生成的最外层容器尺寸，不干扰 Leaflet 内部瓦片清晰度 */
   .visitor-map > div,
   .visitor-map > iframe {
