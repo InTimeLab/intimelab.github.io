@@ -57,7 +57,7 @@ redirect_from:
 
   .visitor-map img {
     display: block;
-    width: 100%;
+    width: 50%;
     height: auto;
     border: 0;
   }
