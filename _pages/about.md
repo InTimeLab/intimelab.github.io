@@ -16,6 +16,16 @@ redirect_from:
     <li>多模态大模型与内容生成等</li>
     <li>深度学习与人工智能安全等</li>
   </ul>
+
+  <!-- 访客地图：位于研究方向正下方，与 .intro-text 同宽 -->
+  <div class="visitor-map">
+    <iframe
+      src="https://mapmyvisitors.com/web/1c56d"
+      title="Visitor Map"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
 </div>
 
 <style>
@@ -34,6 +44,23 @@ redirect_from:
   .intro-text li {
     margin-bottom: 0.3em;
     line-height: 1.6;
+  }
+
+  /* 地图容器：继承 .intro-text 宽度 */
+  .visitor-map {
+    width: 100%;
+    margin-top: 1.2em;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #fff;
+  }
+
+  .visitor-map iframe {
+    width: 100%;
+    height: 360px;
+    display: block;
+    border: 0;
   }
 
   .news {
@@ -62,18 +89,23 @@ redirect_from:
     .intro-text {
       width: auto;
     }
+
     .news {
       position: static;
       width: auto;
       height: auto;
       margin-top: 1em;
     }
+
     .map {
       width: auto;
     }
+
+    .visitor-map iframe {
+      height: 300px;
+    }
   }
 </style>
-
 
 <div class="news">
     <strong>最新消息：</strong><br>    
@@ -124,3 +156,4 @@ redirect_from:
     <em>25年02月27日，祝贺<strong>张宜飞</strong>自监督文本识别工作被<strong style="">CVPR 2025</strong>接收！</em><br>
     <em>24年12月10日，祝贺<strong>申化文/吕嘉昊/张言</strong>的多语言VIE/任意阅读顺序文字Spotting/视频TextVQA、<strong>张傲婷</strong>的增量检测/多标签类增量共5项工作被<strong style="">AAAI 2025</strong>接收！</em><br>
     <em>24年09月26日，祝贺<strong>曾维超</strong>可视文字编辑工作被<strong style="">NeurIPS 2024</strong>接收！Spotlight类型报告。</em><br><br><br>
+</div>
