@@ -16,6 +16,18 @@ redirect_from:
     <li>多模态大模型与内容生成等</li>
     <li>深度学习与人工智能安全等</li>
   </ul>
+
+  <!-- MapMyVisitors 静态地图嵌入：显式声明宽高并锁定比例，避免刷新时被截断 -->
+  <div class="visitor-map">
+    <a href="https://mapmyvisitors.com/web/1caaz" title="Visit tracker" target="_blank" rel="noopener">
+      <img
+        src="https://mapmyvisitors.com/map.png?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;t=tt"
+        width="460"
+        height="276"
+        alt="Visit tracker"
+        loading="lazy" />
+    </a>
+  </div>
 </div>
 
 <style>
@@ -36,6 +48,30 @@ redirect_from:
   .intro-text li {
     margin-bottom: 0.3em;
     line-height: 1.6;
+  }
+
+  /* 地图容器：固定最大宽度并锁定宽高比，防止刷新时宽度被压缩或裁切 */
+  .visitor-map {
+    width: 100%;
+    max-width: 460px;
+    margin-top: 1.2em;
+    aspect-ratio: 460 / 276; /* 与图片固有比例一致 */
+    overflow: visible;
+  }
+
+  .visitor-map a {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .visitor-map img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 0;
+    border-radius: 4px;
+    object-fit: contain; /* 确保图片完整显示，不裁剪 */
   }
 
   .news {
@@ -59,6 +95,10 @@ redirect_from:
   @media screen and (max-width: 800px) {
     .intro-text {
       width: 100%;
+    }
+
+    .visitor-map {
+      max-width: 100%;
     }
 
     .news {
