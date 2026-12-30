@@ -16,19 +16,6 @@ redirect_from:
     <li>多模态大模型与内容生成等</li>
     <li>深度学习与人工智能安全等</li>
   </ul>
-
-  <!-- MapMyVisitors 静态地图嵌入：已注释，不再显示
-  <div class="visitor-map">
-    <a href="https://mapmyvisitors.com/web/1caaz" title="Visit tracker" target="_blank" rel="noopener">
-      <img
-        src="https://mapmyvisitors.com/map.png?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;t=tt"
-        width="460"
-        height="276"
-        alt="Visit tracker"
-        loading="lazy" />
-    </a>
-  </div>
-  -->
 </div>
 
 <style>
