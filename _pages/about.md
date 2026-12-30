@@ -72,7 +72,7 @@ redirect_from:
     top: 7%;
     right: 6%;
     width: 31%;
-    height: 43%;
+    height: 23%;
     overflow-y: auto;
     overflow-x: hidden;
     padding: 10px;
