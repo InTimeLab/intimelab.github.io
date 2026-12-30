@@ -44,6 +44,10 @@
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar icon-pad-right"></i>Google Scholar</a></li>
       {% endif %}
+      {% assign dblp_url = author.dblp | default: author.DBLP %}
+      {% if dblp_url %}
+        <li><a href="{{ dblp_url }}"><i class="ai ai-dblp ai-fw icon-pad-right"></i>DBLP</a></li>
+      {% endif %}
       {% if author.impactstory %}
         <li><a href="{{ author.impactstory }}"><i class="ai ai-impactstory ai-fw icon-pad-right"></i>Impactstory</a></li>
       {% endif %}
@@ -150,6 +154,7 @@
       {% if author.zhihu %}
       <li><a href="{{ author.zhihu }}"><i class="fab fa-fw fa-zhihu icon-pad-right" aria-hidden="true"></i>Zhihu</a></li>
       {% endif %}      
+      
     </ul>
   </div>
 </div>
