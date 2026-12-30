@@ -20,14 +20,16 @@ redirect_from:
   <!-- MapMyVisitors 静态地图嵌入：位于研究方向正下方 -->
   <div class="visitor-map">
     <a href="https://mapmyvisitors.com/web/1caaz" title="Visit tracker" target="_blank" rel="noopener">
-      <img src="https://mapmyvisitors.com/map.png?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff" alt="Visit tracker" />
+      <img src="https://mapmyvisitors.com/map.png?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&amp;cl=ffffff&amp;t=tt" alt="Visit tracker" />
     </a>
   </div>
 </div>
 
 <style>
   .intro-text {
-    width: 65%; /* 桌面端避开右侧绝对定位的 .news */
+    width: 58%; /* 避开右侧绝对定位的 .news，防止右侧地图被遮挡 */
+    max-width: 100%;
+    box-sizing: border-box;
     text-wrap: wrap;
     overflow-wrap: break-word;
     word-break: break-word;
@@ -43,9 +45,10 @@ redirect_from:
     line-height: 1.6;
   }
 
-  /* 地图容器：与上方研究方向同宽 */
+  /* 地图容器：与上方研究方向对齐，限制最大宽度避免拉伸发虚 */
   .visitor-map {
     width: 100%;
+    max-width: 460px;
     margin-top: 1.2em;
     overflow: hidden;
   }
@@ -60,12 +63,14 @@ redirect_from:
     width: 100%;
     height: auto;
     border: 0;
+    border-radius: 4px;
   }
 
+  /* 右侧新闻框：左边界 63%，与左侧 58% 留出 5% 安全间距 */
   .news {
     position: absolute;
     top: 7%;
-    right: 7%;
+    right: 6%;
     width: 31%;
     height: 53%;
     overflow-y: auto;
@@ -80,24 +85,20 @@ redirect_from:
     font-size: 14px;
   }
 
-  .map {
-    width: 40%;
-  }
-
   @media screen and (max-width: 800px) {
     .intro-text {
-      width: auto;
+      width: 100%;
+    }
+
+    .visitor-map {
+      max-width: 100%;
     }
 
     .news {
       position: static;
-      width: auto;
+      width: 100%;
       height: auto;
       margin-top: 1em;
-    }
-
-    .map {
-      width: auto;
     }
   }
 </style>
