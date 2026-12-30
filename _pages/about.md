@@ -17,6 +17,7 @@ redirect_from:
     <li>深度学习与人工智能安全等</li>
   </ul>
 
+{% comment %}
   <!-- MapMyVisitors 静态地图嵌入：显式声明宽高并锁定比例，避免刷新时被截断 -->
   <div class="visitor-map">
     <a href="https://mapmyvisitors.com/web/1caaz" title="Visit tracker" target="_blank" rel="noopener">
@@ -28,6 +29,7 @@ redirect_from:
         loading="lazy" />
     </a>
   </div>
+  {% endcomment %}
 </div>
 
 <style>
@@ -50,6 +52,7 @@ redirect_from:
     line-height: 1.6;
   }
 
+  {% comment %}
   /* 地图容器：固定最大宽度并锁定宽高比，防止刷新时宽度被压缩或裁切 */
   .visitor-map {
     width: 100%;
@@ -73,6 +76,7 @@ redirect_from:
     border-radius: 4px;
     object-fit: contain; /* 确保图片完整显示，不裁剪 */
   }
+  {% endcomment %}
 
   .news {
     position: absolute;
