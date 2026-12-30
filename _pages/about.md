@@ -19,8 +19,8 @@ redirect_from:
 
   <!-- 访客地图 Widget：位于研究方向正下方，控制宽度 <= 512px 以完整显示全球 -->
   <div class="visitor-map">
-    <script type="text/javascript" id="mapmyvisitors"
-      src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&cl=ffffff&w=a&t=tt">
+    <script type="text/javascript" id="mapmyvisitors"    
+      src="https://mapmyvisitors.com/map.js?d=1HhsovLCWjR1gSAOCBKjONJDxtJNNTimR6GaTLJM54I&cl=ffffff&w=a&t=tt&zoom=1">
     </script>
   </div>
 </div>
