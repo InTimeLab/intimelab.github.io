@@ -81,7 +81,7 @@ redirect_from:
   }
 
   .map {
-    width: 60%;
+    width: 40%;
   }
 
   @media screen and (max-width: 800px) {
