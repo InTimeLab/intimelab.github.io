@@ -20,7 +20,7 @@ redirect_from:
 
 <style>
   .intro-text {
-    width: 58%; /* 桌面端避开右侧绝对定位的 .news */
+    width: 65%; /* 桌面端避开右侧绝对定位的 .news */
     text-wrap: wrap;
     overflow-wrap: break-word;
     word-break: break-word;
