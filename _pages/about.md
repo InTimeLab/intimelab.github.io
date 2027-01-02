@@ -20,7 +20,7 @@ redirect_from:
 
 <style>
   .intro-text {
-    width: 60%;
+    width: 73%;
     max-width: 100%;
     box-sizing: border-box;
     text-wrap: wrap;
@@ -41,8 +41,8 @@ redirect_from:
   .news {
     position: absolute;
     top: 7%;
-    right: 6%;
-    width: 31%;
+    right: 5%;
+    width: 32%;
     height: 65%;
     overflow-y: auto;
     overflow-x: hidden;
@@ -56,7 +56,7 @@ redirect_from:
     font-size: 14px;
   }
 
-  @media screen and (max-width: 800px) {
+  @media screen and (max-width: 1100px) {
     .intro-text {
       width: 100%;
     }
